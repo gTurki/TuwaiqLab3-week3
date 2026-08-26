@@ -61,6 +61,10 @@ public class User {
                 Book book = (Book) media;
                 if (book.getStock() > 0) {
                     book.setStock(book.getStock() - 1);
+                } else {
+                    System.out.println("The" + book.getTitle() + "is out of stock!");
+                    System.out.println("The " + book.getTitle() + " has been removed from the shopping cart");
+                    continue;
                 }
             }
             purchaseMediaList.add(media);
